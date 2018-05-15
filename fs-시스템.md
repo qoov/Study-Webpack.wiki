@@ -1,0 +1,1 @@
+file system 에서 Sync가 붙는 친구들은 Blocking 동작을 하는 친구들이며, 붙지 않은 친구들은 NonBlocking 동작을 하는 친구들이다.
